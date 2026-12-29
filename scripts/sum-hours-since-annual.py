@@ -20,7 +20,7 @@ CODE_TO_TAIL = {
     "G9S": "N11139S",  # White 1-26
     "GYP": "N136YP",  # 1-36
     "GSS": "N160SS",  # Grob
-    # N27037 White/Yellow 1-26 — annual due unknown; no reliable code
+    # N2703Z White/Yellow 1-26 — annual due unknown; no reliable code
 }
 
 # Annual due MM/YY -> approximate last-annual start (same month, prior year)
@@ -29,7 +29,7 @@ FLEET = {
     "N7757S": {"due": "05/27", "last_annual": date(2026, 5, 1)},
     "N2479W": {"due": "12/26", "last_annual": date(2025, 12, 1)},
     "N11139S": {"due": "05/27", "last_annual": date(2026, 5, 1)},
-    "N27037": {"due": None, "last_annual": None},
+    "N2703Z": {"due": None, "last_annual": None},
     "N136YP": {"due": "05/27", "last_annual": date(2026, 5, 1)},
     "N160SS": {"due": "01/27", "last_annual": date(2026, 1, 1)},
 }
@@ -138,7 +138,7 @@ def main() -> None:
         },
         "notes": {
             "N7757S": "Mapped from G0S (only other club 2-33 code; flew same day as G5S).",
-            "N27037": "Annual due unknown; no reliable log code; hours left blank.",
+            "N2703Z": "Annual due unknown; no reliable log code; hours left blank.",
             "method": "Sum durations on/after approx last annual (due month prior year).",
             "coverage": "Report window 11/22/2025–11/22/2026; N1185S annual ~10/2025 may miss early hours.",
         },

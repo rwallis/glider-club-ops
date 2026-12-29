@@ -130,10 +130,10 @@ export const SEED_AIRCRAFT_FLEET: AircraftRecord[] = [
     lastUpdated: '2026-11-22',
   }),
   glider({
-    id: 'n27037',
+    id: 'n2703z',
     type: '1-26',
     color: 'White/Yellow',
-    tail: 'N27037',
+    tail: 'N2703Z',
     status: 'Down',
     lastAnnual: null,
     dueMmYy: null,
@@ -177,17 +177,37 @@ export function inferAircraftCategory(type: string): AircraftCategory {
   return 'glider'
 }
 
+const LEGACY_AIRCRAFT_IDS: Record<string, string> = {
+  n27037: 'n2703z',
+}
+
+const LEGACY_TAILS: Record<string, string> = {
+  N27037: 'N2703Z',
+}
+
+function migrateAircraftId(id: string): string {
+  return LEGACY_AIRCRAFT_IDS[id] ?? id
+}
+
+function migrateTail(tail: string | undefined, seedTail: string | undefined, id: string): string {
+  const raw = (tail ?? '').trim().toUpperCase()
+  if (raw && LEGACY_TAILS[raw]) return LEGACY_TAILS[raw]
+  if (raw) return raw
+  return seedTail ?? id.toUpperCase()
+}
+
 /** Merge stored rows with seed defaults (category / hoursLastEntered). */
 export function normalizeAircraftRecord(
   raw: Partial<AircraftRecord> & { id: string }
 ): AircraftRecord {
-  const seed = SEED_AIRCRAFT_FLEET.find((a) => a.id === raw.id)
+  const id = migrateAircraftId(raw.id)
+  const seed = SEED_AIRCRAFT_FLEET.find((a) => a.id === id)
   const type = raw.type ?? seed?.type ?? 'Unknown'
   return {
-    id: raw.id,
+    id,
     type,
     color: raw.color ?? seed?.color ?? null,
-    tail: raw.tail ?? seed?.tail ?? raw.id.toUpperCase(),
+    tail: migrateTail(raw.tail, seed?.tail, id),
     category: raw.category ?? seed?.category ?? inferAircraftCategory(type),
     status: raw.status === 'Up' || raw.status === 'Down' ? raw.status : (seed?.status ?? 'Down'),
     lastAnnual: raw.lastAnnual ?? seed?.lastAnnual ?? null,

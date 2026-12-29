@@ -15,13 +15,13 @@
     "N7757S": 2.5,
     "N2479W": 43.9,
     "N11139S": 21.6,
-    "N27037": null,
+    "N2703Z": null,
     "N136YP": 30.2,
     "N160SS": 18.9
   },
   "notes": {
     "N7757S": "Mapped from G0S (only other club 2-33 code; flew same day as G5S).",
-    "N27037": "Annual due unknown; no reliable log code; hours left blank.",
+    "N2703Z": "Annual due unknown; no reliable log code; hours left blank.",
     "method": "Sum durations on/after approx last annual (due month prior year).",
     "coverage": "Report window 11/22/2025\u201311/22/2026."
   }

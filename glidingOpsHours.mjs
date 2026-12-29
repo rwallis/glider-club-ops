@@ -588,7 +588,7 @@ export async function fetchHoursSinceAnnual(options = {}) {
     { tail: 'N7757S', category: 'glider', dueMmYy: '05/27' },
     { tail: 'N2479W', category: 'glider', dueMmYy: '12/26' },
     { tail: 'N11139S', category: 'glider', dueMmYy: '05/27' },
-    { tail: 'N27037', category: 'glider', dueMmYy: null },
+    { tail: 'N2703Z', category: 'glider', dueMmYy: null },
     { tail: 'N136YP', category: 'glider', dueMmYy: '05/27' },
     { tail: 'N160SS', category: 'glider', dueMmYy: '01/27' },
     { tail: 'N42VA', category: 'tow', dueMmYy: '05/26' },

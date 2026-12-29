@@ -20,7 +20,7 @@ FLEET = [
     ("2-33", "White", "N2479W", "Up", "", "12/26", 43.9, "", "2026-11-22", "amber", "Demo Up"),
     ("Grob", "", "N160SS", "Up", "", "01/27", 18.9, "", "2026-11-22", "green", "Demo Up"),
     ("1-26", "White", "N11139S", "Up", "", "05/27", 21.6, "", "2026-11-22", "green", "Demo N/A"),
-    ("1-26", "White/Yellow", "N27037", "Down", "", "", "", "Annual due unknown", "2026-11-22", "unknown", "Demo N/A"),
+    ("1-26", "White/Yellow", "N2703Z", "Down", "", "", "", "Annual due unknown", "2026-11-22", "unknown", "Demo N/A"),
     ("1-36", "", "N136YP", "Up", "", "05/27", 30.2, "", "2026-11-22", "green", "Demo N/A"),
 ]
 

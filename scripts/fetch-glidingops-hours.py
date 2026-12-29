@@ -62,7 +62,7 @@ FLEET = {
     "N7757S": {"due": "05/27", "last_annual": date(2026, 5, 1)},
     "N2479W": {"due": "12/26", "last_annual": date(2025, 12, 1)},
     "N11139S": {"due": "05/27", "last_annual": date(2026, 5, 1)},
-    "N27037": {"due": None, "last_annual": None},
+    "N2703Z": {"due": None, "last_annual": None},
     "N136YP": {"due": "05/27", "last_annual": date(2026, 5, 1)},
     "N160SS": {"due": "01/27", "last_annual": date(2026, 1, 1)},
 }
@@ -498,7 +498,7 @@ def main() -> int:
         "hoursSinceAnnual": {t: results[t] for t in FLEET},
         "notes": {
             "N7757S": "Mapped from G0S (only other club 2-33 code; flew same day as G5S).",
-            "N27037": "Annual due unknown; no reliable log code; hours left blank.",
+            "N2703Z": "Annual due unknown; no reliable log code; hours left blank.",
             "method": "Sum durations on/after approx last annual (due month prior year).",
             "coverage": f"Report window {format_form_date(start)}–{format_form_date(end)}.",
         },
